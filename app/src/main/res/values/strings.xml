@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- This is the app name -->
+    <string name="app_name">iStream</string>
+
+    <!-- This is the loading text -->
+    <string name="loading_text">Loading...</string>
+
+    <!-- These are login screen texts -->
+    <string name="login_title">iStream Login</string>
+    <string name="username_hint">Enter username</string>
+    <string name="password_hint">Enter password</string>
+    <string name="login_button">Login</string>
+    <string name="signup_button">Sign Up</string>
+
+    <!-- These are sign up screen texts -->
+    <string name="signup_title">Create Account</string>
+    <string name="fullname_hint">Enter full name</string>
+    <string name="confirm_password_hint">Confirm password</string>
+    <string name="create_account_button">Create Account</string>
+
+    <!-- These are home screen texts -->
+    <string name="home_title">iStream Home</string>
+    <string name="youtube_url_hint">Enter YouTube video URL</string>
+    <string name="play_button">Play</string>
+    <string name="add_to_playlist">Add To Playlist</string>
+    <string name="my_playlist">My Playlist</string>
+    <string name="logout_button">Logout</string>
+
+    <!-- These are playlist screen texts -->
+    <string name="playlist_title">My Playlist</string>
+
+</resources>

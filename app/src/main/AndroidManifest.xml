@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- This permission allows internet access for YouTube playback -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- This is the application section -->
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <!-- This is the main launcher activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <!-- This makes MainActivity the launcher screen -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- This is the login activity -->
+        <activity android:name=".LoginActivity" />
+
+        <!-- This is the sign up activity -->
+        <activity android:name=".SignUpActivity" />
+
+        <!-- This is the home activity -->
+        <activity android:name=".HomeActivity" />
+
+        <!-- This is the playlist activity -->
+        <activity android:name=".PlaylistActivity" />
+
+    </application>
+
+</manifest>

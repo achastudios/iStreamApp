@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- This layout is for the iStream home screen -->
+<!-- It shows the URL input, buttons, and YouTube player -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- This is the title text -->
+    <TextView
+        android:id="@+id/app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/home_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- This input is for the YouTube URL -->
+    <EditText
+        android:id="@+id/url_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/youtube_url_hint"
+        android:layout_marginBottom="12dp" />
+
+    <!-- This button plays the video -->
+    <Button
+        android:id="@+id/play_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/play_button"
+        android:layout_marginBottom="12dp" />
+
+    <!-- This button adds the video to playlist -->
+    <Button
+        android:id="@+id/add_playlist_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/add_to_playlist"
+        android:layout_marginBottom="12dp" />
+
+    <!-- This button opens the playlist screen -->
+    <Button
+        android:id="@+id/my_playlist_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/my_playlist"
+        android:layout_marginBottom="12dp" />
+
+    <!-- This button logs the user out -->
+    <Button
+        android:id="@+id/logout_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/logout_button"
+        android:layout_marginBottom="16dp" />
+
+    <!-- This WebView shows the YouTube iframe player -->
+    <WebView
+        android:id="@+id/youtube_player"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
